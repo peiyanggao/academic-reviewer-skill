@@ -1,4 +1,4 @@
 interface:
   display_name: "Academic Reviewer"
-  short_description: "针对 Nature 系列投稿前稿件，出具一份基于文内证据的模拟审稿报告"
-  default_prompt: "请用 $academic-reviewer 审阅我的投稿前稿件，给出一份完整的模拟外审报告，说明每项主要质疑的依据及足以消除疑虑的修改。"
+  short_description: "Pre-submission peer review / 投稿前模拟审稿，指出主要问题并给出修改建议"
+  default_prompt: "请用 $academic-reviewer 审阅这篇论文，告诉我投稿前应该先改哪些地方。"

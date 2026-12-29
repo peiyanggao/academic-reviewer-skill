@@ -1,79 +1,54 @@
 # Academic Reviewer
 
-[中文][zh] · [Download v1.0.0](https://github.com/peiyanggao/academic-reviewer-skill/releases/download/v1.0.0/academic-reviewer-v1.0.0.zip) · [Sample report](academic-reviewer/references/example.md) · [Evaluation](docs/validation.md)
+[中文][zh] · [Download v1.0.1](https://github.com/peiyanggao/academic-reviewer-skill/releases/download/v1.0.1/academic-reviewer-v1.0.1.zip) · [Full review in Chinese](academic-reviewer/references/example.md)
 
-Get **one pre-submission peer review** of a research manuscript. For each major concern, the reviewer should point to the evidence, explain which conclusion is at stake and say what would settle the question. The report can be in English or Chinese.
+Check whether your results support your conclusions before you submit. Academic Reviewer writes a mock peer review with major and minor comments. Each major comment points to a passage, figure or table and suggests a revision.
 
-Academic Reviewer draws on an analysis of public peer review files for 3,310 published papers across 25 Nature Portfolio journals. It is an independent project. It does not represent a journal, estimate acceptance odds or require access to the development corpus.
+## Sample review of a fictional manuscript
 
-## What counts as enough evidence?
+**Manuscript** “Our method reduced the error in snowline location by 44%.”
 
-In the [fictional snow mapping example](academic-reviewer/references/example.md), one method produced maps on 72 days and the baseline on 120. Comparing their reported errors of 18 and 32 metres suggests a 44% reduction. A supplementary table already compares the 72 days on which both returned a map. On those days the error fell from 20 to 18 metres, **a 10% reduction**.
+**Reviewer** Table 1 compares 72 days for the new method with 120 for the baseline. Please use the matched dates in Table S2. On the 72 days when both methods produced maps, mean error fell from 20 to 18 metres, a **10% reduction**.
 
-The authors can correct the accuracy claim using that table. The claim of continuous coverage still needs attention because 48 days are missing. If the authors restrict their claim to the days with observations, both issues can be resolved using existing material.
+## How to use it
 
-## Install
-
-[Download the ZIP](https://github.com/peiyanggao/academic-reviewer-skill/releases/download/v1.0.0/academic-reviewer-v1.0.0.zip) and extract it. Install the entire `academic-reviewer/` directory, including its `references/` and `agents/` folders, in a compatible agent. Alternatively, give your agent this request.
+Extract the ZIP and install the entire `academic-reviewer/` folder, or ask your assistant to install [the skill from GitHub](https://github.com/peiyanggao/academic-reviewer-skill/tree/v1.0.1/academic-reviewer). Attach your manuscript, figures and supplements, or just the abstract. Only share materials you have permission to provide.
 
 ```text
-Install the academic-reviewer skill from this tagged directory.
-https://github.com/peiyanggao/academic-reviewer-skill/tree/v1.0.0/academic-reviewer
+$academic-reviewer Review this manuscript in English. Which issues should I address first?
 ```
 
-If installation is unavailable, open [SKILL.md](academic-reviewer/SKILL.md) with the accompanying guides in your workspace. The skill consists of text files. It needs a host language model, with no separate database or runtime scripts.
+The skill draws on **20,851 public reviews** of 3,310 papers in 25 Nature Portfolio journals. You don’t need the original reports to use it. [Methods and evaluation](docs/validation.md)
 
-## Try it
-
-Attach the current manuscript, figures, legends, methods and any relevant supplements. Use material you are authorized to share. Check the host's data settings before supplying unpublished work.
-
-```text
-$academic-reviewer Review the attached manuscript in English before submission.
-Write one report. Tell me what is convincing, what I should fix first,
-and what evidence or change in scope would resolve each major concern.
-```
-
-Only have an abstract? Request a review limited to the abstract. The reviewer should identify what still depends on unseen material. If you receive a decision letter later, [Academic Response](https://github.com/peiyanggao/academic-response-skill) can help with a point-by-point reply. Each skill works independently.
-
-[How the evaluation was run](docs/validation.md) · [Release files and checksum](https://github.com/peiyanggao/academic-reviewer-skill/releases/tag/v1.0.0)
+For help replying to reviewers, see [Academic Response](https://github.com/peiyanggao/academic-response-skill).
 
 ---
 
 <a id="zh"></a>
 
-## Academic Reviewer 中文说明
+## Academic Reviewer · 投稿前模拟审稿
 
-**投稿前，先读一份有依据的模拟外审报告。** 报告会肯定有证据支撑的贡献，指出最值得优先处理的问题，并说明什么样的补充、重算或限定足以消除疑虑。可用中文或英文，无需先指定某本期刊。
+[下载 v1.0.1 技能包](https://github.com/peiyanggao/academic-reviewer-skill/releases/download/v1.0.1/academic-reviewer-v1.0.1.zip) · [查看完整审稿报告](academic-reviewer/references/example.md)
 
-开发时分析了 Nature 系列 25 本期刊中 3,310 篇已发表论文的公开评审档案。项目独立开发，不代表期刊，不预测录用结果。使用时无需下载这些档案。
+投稿前，用 Academic Reviewer 检查论文的主要结论是否有充分依据。报告按主次列出审稿意见，标明相关段落或图表，并给出修改建议。
 
-### 一个审稿判断
+### 审稿示例（虚构）
 
-[虚构的雪线制图稿件](academic-reviewer/references/example.md)称定位误差从 32 米降到 18 米，下降约 44%。但两种方法成功出图的天数分别是 120 天和 72 天。补表已有同日对照，在两法都出图的 72 天里，误差从 20 米降至 18 米，降幅是 **10%**。
+**论文摘要**　“新方法将雪线定位误差降低了 44%。”
 
-作者可以直接用补表修正精度结论。剩下 48 天没有出图，仍影响“整个雪季连续制图”的说法。若将用途限定为满足质量条件时的制图，并报告实际覆盖率，两项疑问都可以用已有材料解决。
+**审稿意见**　表 1 中两种方法的统计天数不同，分别为 72 天和 120 天。建议引用补表 S2 的同日比较结果。在两种方法都能出图的 72 天里，平均误差从 20 米降至 18 米，降幅为 **10%**。
 
 ### 安装与使用
 
-[下载 v1.0.0 技能包](https://github.com/peiyanggao/academic-reviewer-skill/releases/download/v1.0.0/academic-reviewer-v1.0.0.zip)，解压后将整个 `academic-reviewer/` 文件夹导入支持技能的助手。保留 `references/` 和 `agents/`。也可以把下面这段话交给助手。
+解压后导入整个 `academic-reviewer/` 文件夹，或让助手从 [GitHub](https://github.com/peiyanggao/academic-reviewer-skill/tree/v1.0.1/academic-reviewer) 安装。可上传论文全文和补充材料，也可只发摘要。请确认你有权分享这些材料。
 
 ```text
-请从以下目录安装 academic-reviewer 技能 v1.0.0。
-https://github.com/peiyanggao/academic-reviewer-skill/tree/v1.0.0/academic-reviewer
+$academic-reviewer 请用中文审阅这篇论文，告诉我投稿前应该先改哪些地方。
 ```
 
-若当前环境不能安装，可在工作目录中让助手读取 [SKILL.md](academic-reviewer/SKILL.md) 及配套指南。技能需要宿主语言模型，不需要单独的数据库或运行脚本。
+我们从 Nature 系列 25 本期刊、3,310 篇论文的 **20,851 份公开审稿报告** 中归纳了审稿方法。使用时无需下载原始材料。[方法与评测][methods-zh]
 
-请确认有权提供材料，先了解所用助手的数据处理设置。附上当前版本的正文、图表、图注、方法与补充材料后，输入以下请求。
-
-```text
-$academic-reviewer 请按 Nature 系列投稿前模拟外审的方式，用中文审阅附件。
-给我一份完整报告。指出最有说服力的结果、最该先改的问题，
-并为每条主要意见写清原稿依据和怎样改就足够。
-```
-
-只有摘要时也可以限定评阅范围。收到正式审稿意见后，可另用 [Academic Response](https://github.com/peiyanggao/academic-response-skill) 准备逐点回复。两个技能可分别安装。
-
-[评测设计、结果与限制](docs/validation.md) · [发布包与校验值](https://github.com/peiyanggao/academic-reviewer-skill/releases/tag/v1.0.0)
+收到审稿意见后，可用 [Academic Response](https://github.com/peiyanggao/academic-response-skill) 逐条回复。
 
 [zh]: #zh
+[methods-zh]: docs/validation.md#zh
