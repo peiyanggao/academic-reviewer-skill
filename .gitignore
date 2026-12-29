@@ -1,0 +1,27 @@
+# Release only the installable skill, distribution checks and public documentation.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/academic-reviewer/
+/academic-reviewer/*
+!/academic-reviewer/SKILL.md
+!/academic-reviewer/agents/
+/academic-reviewer/agents/*
+!/academic-reviewer/agents/openai.yaml
+!/academic-reviewer/references/
+/academic-reviewer/references/*
+!/academic-reviewer/references/*.md
+!/docs/
+/docs/*
+!/docs/validation.md
+!/scripts/
+/scripts/*
+!/scripts/package.py
+.DS_Store
+__pycache__/
+
+# Private outputs are never bundled.
+/outputs/
+/corpus-local/
+/dist/
