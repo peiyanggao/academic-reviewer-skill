@@ -1,10 +1,12 @@
 <a id="english"></a>
 
-# Academic Reviewer Skill v1.0.1
+# Academic Reviewer Skill v1.1.0
 
 **Be fair. Ground each concern in the manuscript and explain how the authors can address it.**
 
 Do your results support the conclusions in your abstract? Academic Reviewer checks the text, figures and supplements, then writes a mock peer review explaining what to revise first. You can also ask it to review just the abstract. [Read a sample report in Chinese](academic-reviewer/references/example.md)
+
+Do you need to run every experiment a reviewer suggests? Academic Reviewer checks each request against your paper and shows you [how other authors handled similar requests](docs/review-tools.md#english).
 
 We examined **20,851 referee reports** from **7,807 rounds of review** for **3,310 papers in 25 journals**, including *Nature*, *Nature Genetics* and *Nature Methods*. We tracked which concerns reviewers raised again and what evidence resolved them. [Sources and evaluation](docs/validation.md)
 
@@ -16,6 +18,8 @@ The skill covers **18 review questions** across six types of claims, from [cause
 - **Check the evidence.** Trace each main conclusion to the methods, figures or tables. Check the numbers, denominators and comparisons.
 - **Prioritize revisions.** Separate problems that could change the conclusions from details such as a missing unit in a figure.
 - **Suggest a revision.** Look for answers in the supplements first. Explain when a narrower claim would suffice and when more evidence is needed.
+- **Assess reviewer requests.** Check whether the concern is justified and whether the proposed experiment is necessary.
+- **Find comparable reviews.** Trace a concern through successive rounds and see what the reviewers accepted, questioned again or withdrew.
 
 ## An Alzheimer’s disease study in *Nature*
 
@@ -39,29 +43,36 @@ Adapted from Aarsland et al. and Anonymous Referee 2 under [CC BY 4.0](https://c
 
 ## Download and use the skill
 
-**1. Download the skill.** [Download v1.0.1 (ZIP)](https://github.com/peiyanggao/academic-reviewer-skill/releases/download/v1.0.1/academic-reviewer-v1.0.1.zip), unzip it and import the `academic-reviewer/` folder into an agent that supports `SKILL.md`. To get the source code, run this command.
+**1. Download the skill.** [Download v1.1.0 (ZIP)](https://github.com/peiyanggao/academic-reviewer-skill/releases/download/v1.1.0/academic-reviewer-v1.1.0.zip), unzip it and import the entire `academic-reviewer/` folder into an agent that supports `SKILL.md`. To get the source code, run this command.
 
 ```sh
-git clone --depth 1 --branch v1.0.1 https://github.com/peiyanggao/academic-reviewer-skill.git
+git clone --depth 1 --branch v1.1.0 https://github.com/peiyanggao/academic-reviewer-skill.git
 ```
 
 **2. Ask your agent or AI assistant.** Copy this message.
 
 ```text
-Please download and install the academic-reviewer skill v1.0.1 from
-https://github.com/peiyanggao/academic-reviewer-skill/tree/v1.0.1/academic-reviewer
+Please download and install the academic-reviewer skill v1.1.0 from
+https://github.com/peiyanggao/academic-reviewer-skill/tree/v1.1.0/academic-reviewer
 If you can read it but cannot install it, use it in this chat.
 ```
 
-Attach a manuscript you have permission to share and ask `$academic-reviewer Which issues should I address before submission?` If your assistant cannot open links, paste the [short prompt](docs/chat.md#english) with a de-identified excerpt.
+Share only material you have permission to use. Try either request.
+
+- `$academic-reviewer What should I revise before submitting this manuscript?`
+- `$academic-reviewer Do we need the external validation reviewer 2 requested? Find two public reviews with different outcomes.`
+
+To search public reviews without a manuscript, use Node.js 18.3+ or open `academic-reviewer/assets/cases.html` after unzipping. The [short chat prompt](docs/chat.md#english) covers pre-submission review only.
 
 <a id="中文"></a><a id="zh"></a>
 
-# 投稿前模拟审稿 v1.0.1
+# 投稿前模拟审稿 v1.1.0
 
 **审稿要公允，质疑要有依据，修改建议要具体。**
 
 论文的数据能支持摘要里的结论吗？投稿前，Academic Reviewer 会对照正文、图表和补充材料，写一份[模拟审稿报告](academic-reviewer/references/example.md)，告诉你哪些地方最需要改。也可以只审摘要。
+
+审稿人建议补的实验，每一项都得做吗？Academic Reviewer 可以对照稿件逐条判断，也能查到[其他作者如何处理类似要求](docs/review-tools.md#zh)。
 
 我们整理了 *Nature*、*Nature Genetics*、*Nature Methods* 等 **25 本期刊、3,310 篇论文**的公开评审材料，共 **7,807 轮、20,851 份审稿报告**。逐轮对照审稿意见，可以看出哪些问题在复审时仍被追问，哪些补充证据说服了审稿人。[材料范围与评测结果](docs/validation.md#zh)
 
@@ -73,6 +84,8 @@ Attach a manuscript you have permission to share and ask `$academic-reviewer Whi
 - **核对结论和证据。** 对照方法、图表和补充材料，检查摘要中的数值、分母和比较条件是否一致。
 - **分清修改主次。** 把可能改变结论的问题列为主要意见，不影响判断的图注疏漏等列为次要意见。
 - **判断要不要补分析。** 先看补充材料是否已有答案，再判断哪些结论只需限定范围，哪些还需要新证据。
+- **评估审稿意见。** 分别判断审稿人的质疑是否成立、指定的实验是否必要。
+- **检索真实案例。** 对照各轮公开评语，看审稿人认可了哪些修改、追问了哪些问题、撤回了哪些要求。
 
 ## 《Nature》阿尔茨海默病研究的审稿实例
 
@@ -96,21 +109,26 @@ Attach a manuscript you have permission to share and ask `$academic-reviewer Whi
 
 ## 下载与使用
 
-**1. 直接下载。** [下载 v1.0.1 技能包（ZIP）](https://github.com/peiyanggao/academic-reviewer-skill/releases/download/v1.0.1/academic-reviewer-v1.0.1.zip)，解压后把整个 `academic-reviewer/` 文件夹导入支持 `SKILL.md` 的智能体。需要源代码时，可运行下面的命令。
+**1. 直接下载。** [下载 v1.1.0 技能包（ZIP）](https://github.com/peiyanggao/academic-reviewer-skill/releases/download/v1.1.0/academic-reviewer-v1.1.0.zip)，解压后把整个 `academic-reviewer/` 文件夹导入支持 `SKILL.md` 的智能体。需要源代码时，可运行下面的命令。
 
 ```sh
-git clone --depth 1 --branch v1.0.1 https://github.com/peiyanggao/academic-reviewer-skill.git
+git clone --depth 1 --branch v1.1.0 https://github.com/peiyanggao/academic-reviewer-skill.git
 ```
 
 **2. 让智能体或 AI 助手帮你安装。** 直接把这段话发给它。
 
 ```text
-请从下面的地址下载并安装 academic-reviewer 技能 v1.0.1。
-https://github.com/peiyanggao/academic-reviewer-skill/tree/v1.0.1/academic-reviewer
+请从下面的地址下载并安装 academic-reviewer 技能 v1.1.0。
+https://github.com/peiyanggao/academic-reviewer-skill/tree/v1.1.0/academic-reviewer
 如果能读取但不能安装，请在这次对话中按它的指引帮我审稿。
 ```
 
-附上有权分享的稿件，输入 `$academic-reviewer 请用中文审稿，告诉我投稿前应该先改哪些地方。` 如果 AI 打不开链接，可以把[精简提示词](docs/chat.md#中文)和脱敏后的论文节选一起贴给它。
+只提供有权分享的材料。投稿前和收到审稿意见后，都可以直接问。
+
+- `$academic-reviewer 这篇稿子投稿前最需要改什么？`
+- `$academic-reviewer 审稿人 2 要求补做外部验证，有必要吗？再找两篇处理方式不同的真实案例。`
+
+只查案例无需提供稿件。检索可用 Node.js 18.3 或更高版本，也可以在解压后打开 `academic-reviewer/assets/cases.html` 离线查询。普通聊天用的[精简提示词](docs/chat.md#中文)仅用于投稿前审稿。
 
 <!-- star-history -->
 
@@ -118,4 +136,4 @@ https://github.com/peiyanggao/academic-reviewer-skill/tree/v1.0.1/academic-revie
 
 ![Cumulative GitHub stars by date added · 按标星日期累计的 GitHub Star 数量](docs/stars.svg)
 
-As of 2026-12-29 UTC. Only current stars are counted. 截至 2026-12-29，仅统计仍保留的 Star。 [Live count · 查看实时数量](https://github.com/peiyanggao/academic-reviewer-skill/stargazers)
+As of 2027-01-01 UTC. Only current stars are counted. 截至 2027-01-01，仅统计仍保留的 Star。 [Live count · 查看实时数量](https://github.com/peiyanggao/academic-reviewer-skill/stargazers)

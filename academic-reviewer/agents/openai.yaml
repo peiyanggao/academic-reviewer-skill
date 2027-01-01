@@ -1,4 +1,4 @@
 interface:
   display_name: "Academic Reviewer"
-  short_description: "Pre-submission peer review / 投稿前模拟审稿，指出主要问题并给出修改建议"
+  short_description: "Peer review / 投稿前模拟审稿、评估审稿意见、检索真实案例"
   default_prompt: "请用 $academic-reviewer 审阅这篇论文，告诉我投稿前应该先改哪些地方。"

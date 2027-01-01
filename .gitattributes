@@ -3,3 +3,4 @@
 *.yaml text eol=lf
 *.py text eol=lf
 *.zip binary
+academic-reviewer/assets/case-index.js binary

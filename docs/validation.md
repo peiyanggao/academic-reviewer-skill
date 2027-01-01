@@ -36,7 +36,7 @@ Each input ran once per approach. No independent experts graded the reports. Sho
 
 If your assistant cannot install skills, open [SKILL.md](../academic-reviewer/SKILL.md) with its guides in your workspace. No separate model, database or original review files are required. Check your assistant’s data settings before sharing unpublished work.
 
-To rebuild the [ZIP and checksum](https://github.com/peiyanggao/academic-reviewer-skill/releases/tag/v1.0.1), run `python3 scripts/package.py --version 1.0.1` at the repository root with Python 3.10 or later. Omit the version to check the files only.
+The results above concern pre-submission review. For the additional checks and usage in v1.1.0, see [reviewer comments and public cases](review-tools.md#english). To build a single ZIP and checksum from this version, run `python3 scripts/package.py --version 1.1.0` at the repository root. Omit the version to validate without writing files.
 
 ---
 
@@ -78,6 +78,6 @@ To rebuild the [ZIP and checksum](https://github.com/peiyanggao/academic-reviewe
 
 若助手不能安装技能，可让它在工作目录中读取 [SKILL.md](../academic-reviewer/SKILL.md) 和配套指南。无需另装模型、数据库或原始评审档案。分享未发表稿件前，请先了解助手的数据处理方式。
 
-如需重新生成 [ZIP 和校验文件](https://github.com/peiyanggao/academic-reviewer-skill/releases/tag/v1.0.1)，在仓库根目录用 Python 3.10 或以上版本运行 `python3 scripts/package.py --version 1.0.1`。省略版本参数可仅检查文件。
+以上对照评测限于投稿前审稿。v1.1.0 新增的[意见评估和案例检索](review-tools.md#zh)另行测试。用 Python 3.10 或以上版本在仓库根目录运行 `python3 scripts/package.py --version 1.1.0` 可生成一个完整的安装包和校验文件。省略版本参数可仅检查文件。
 
 [zh]: #zh

@@ -12,14 +12,27 @@
 !/academic-reviewer/references/
 /academic-reviewer/references/*
 !/academic-reviewer/references/*.md
+!/academic-reviewer/scripts/
+/academic-reviewer/scripts/*
+!/academic-reviewer/scripts/engine.js
+!/academic-reviewer/scripts/search.js
+!/academic-reviewer/assets/
+/academic-reviewer/assets/*
+!/academic-reviewer/assets/cases.html
+!/academic-reviewer/assets/case-index.js
 !/docs/
 /docs/*
 !/docs/validation.md
+!/docs/review-tools.md
 !/docs/chat.md
 !/docs/stars.svg
 !/scripts/
 /scripts/*
 !/scripts/package.py
+!/scripts/build_review_cases.py
+!/scripts/case_notes.json
+!/scripts/test_review_tools.js
+!/scripts/test_case_browser.js
 .DS_Store
 __pycache__/
 
